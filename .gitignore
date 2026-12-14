@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project 01 - Generated monitoring files
+project-01-network-device-monitor/logs/
+project-01-network-device-monitor/reports/
+
+# Private device inventories
+devices.local.csv
+
+# Environment variables and credentials
+.env
+.env.local
